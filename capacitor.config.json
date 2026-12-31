@@ -1,0 +1,8 @@
+{
+  "appId": "com.retrokart.gp3d",
+  "appName": "レトロカートGP 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "レトロカートGP 3D",
+  "description": "SFC風3Dカートレースゲーム。コース作成エディター、グランプリカップ、8人レース、ドリフト、アイテム、デバッグモード搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
